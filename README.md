@@ -6,28 +6,83 @@
 
 | Total Problems | Topics |
 |---|---|
-| 1 | 2 |
+| 14 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [implementation](#implementation) (1)
-- [strings](#strings) (1)
+- [*special](#special) (1)
+- [brute force](#brute-force) (4)
+- [greedy](#greedy) (3)
+- [implementation](#implementation) (9)
+- [math](#math) (4)
+- [sortings](#sortings) (1)
+- [strings](#strings) (5)
 
 ---
+
+### *special
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 158A | [Следующий раунд](https://codeforces.com/contest/158/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/158/A%20-%20%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D1%80%D0%B0%D1%83%D0%BD%D0%B4/solution.java) |
+
+### brute force
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 4A | [Арбуз](https://codeforces.com/contest/4/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/4/A%20-%20%D0%90%D1%80%D0%B1%D1%83%D0%B7/solution.java) |
+| 231A | [Команда](https://codeforces.com/contest/231/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/231/A%20-%20%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0/solution.java) |
+| 236A | [Девушка или Юноша](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/236/A%20-%20%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%AE%D0%BD%D0%BE%D1%88%D0%B0/solution.java) |
+| 546A | [Солдат и бананы](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/546/A%20-%20%D0%A1%D0%BE%D0%BB%D0%B4%D0%B0%D1%82%20%D0%B8%20%D0%B1%D0%B0%D0%BD%D0%B0%D0%BD%D1%8B/solution.java) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 50A | [Укладка доминошками](https://codeforces.com/contest/50/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/50/A%20-%20%D0%A3%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%B8%D0%BD%D0%BE%D1%88%D0%BA%D0%B0%D0%BC%D0%B8/solution.java) |
+| 231A | [Команда](https://codeforces.com/contest/231/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/231/A%20-%20%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0/solution.java) |
+| 339A | [Математика спешит на помощь](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/339/A%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%D1%81%D0%BF%D0%B5%D1%88%D0%B8%D1%82%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C/solution.java) |
 
 ### implementation
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 41A | [Перевод](https://codeforces.com/contest/41/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/41/A%20-%20%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4/solution.java) |
+| 112A | [Петя и строки](https://codeforces.com/contest/112/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/112/A%20-%20%D0%9F%D0%B5%D1%82%D1%8F%20%D0%B8%20%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8/solution.java) |
+| 158A | [Следующий раунд](https://codeforces.com/contest/158/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/158/A%20-%20%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D1%80%D0%B0%D1%83%D0%BD%D0%B4/solution.java) |
+| 236A | [Девушка или Юноша](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/236/A%20-%20%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%AE%D0%BD%D0%BE%D1%88%D0%B0/solution.java) |
+| 263A | [Красивая матрица](https://codeforces.com/contest/263/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/263/A%20-%20%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D0%B0/solution.java) |
+| 266A | [Камни на столе](https://codeforces.com/contest/266/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/266/A%20-%20%D0%9A%D0%B0%D0%BC%D0%BD%D0%B8%20%D0%BD%D0%B0%20%D1%81%D1%82%D0%BE%D0%BB%D0%B5/solution.java) |
+| 281A | [Капитализация слова](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/281/A%20-%20%D0%9A%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0/solution.java) |
+| 339A | [Математика спешит на помощь](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/339/A%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%D1%81%D0%BF%D0%B5%D1%88%D0%B8%D1%82%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C/solution.java) |
+| 546A | [Солдат и бананы](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/546/A%20-%20%D0%A1%D0%BE%D0%BB%D0%B4%D0%B0%D1%82%20%D0%B8%20%D0%B1%D0%B0%D0%BD%D0%B0%D0%BD%D1%8B/solution.java) |
+| 791A | [Мишка и старший брат](https://codeforces.com/contest/791/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/791/A%20-%20%D0%9C%D0%B8%D1%88%D0%BA%D0%B0%20%D0%B8%20%D1%81%D1%82%D0%B0%D1%80%D1%88%D0%B8%D0%B9%20%D0%B1%D1%80%D0%B0%D1%82/solution.java) |
+
+### math
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 4A | [Арбуз](https://codeforces.com/contest/4/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/4/A%20-%20%D0%90%D1%80%D0%B1%D1%83%D0%B7/solution.java) |
+| 50A | [Укладка доминошками](https://codeforces.com/contest/50/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/50/A%20-%20%D0%A3%D0%BA%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%B8%D0%BD%D0%BE%D1%88%D0%BA%D0%B0%D0%BC%D0%B8/solution.java) |
+| 546A | [Солдат и бананы](https://codeforces.com/contest/546/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/546/A%20-%20%D0%A1%D0%BE%D0%BB%D0%B4%D0%B0%D1%82%20%D0%B8%20%D0%B1%D0%B0%D0%BD%D0%B0%D0%BD%D1%8B/solution.java) |
+| 617A | [Слоник](https://codeforces.com/contest/617/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/617/A%20-%20%D0%A1%D0%BB%D0%BE%D0%BD%D0%B8%D0%BA/solution.java) |
+
+### sortings
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 339A | [Математика спешит на помощь](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/339/A%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%D1%81%D0%BF%D0%B5%D1%88%D0%B8%D1%82%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C/solution.java) |
 
 ### strings
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
-| 41A | [Перевод](https://codeforces.com/contest/41/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/41/A%20-%20%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4/solution.java) |
+| 71A | [Слишком длинные слова](https://codeforces.com/contest/71/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/71/A%20-%20%D0%A1%D0%BB%D0%B8%D1%88%D0%BA%D0%BE%D0%BC%20%D0%B4%D0%BB%D0%B8%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0/solution.java) |
+| 112A | [Петя и строки](https://codeforces.com/contest/112/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/112/A%20-%20%D0%9F%D0%B5%D1%82%D1%8F%20%D0%B8%20%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8/solution.java) |
+| 236A | [Девушка или Юноша](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/236/A%20-%20%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%AE%D0%BD%D0%BE%D1%88%D0%B0/solution.java) |
+| 281A | [Капитализация слова](https://codeforces.com/contest/281/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/281/A%20-%20%D0%9A%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0/solution.java) |
+| 339A | [Математика спешит на помощь](https://codeforces.com/contest/339/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/339/A%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%D1%81%D0%BF%D0%B5%D1%88%D0%B8%D1%82%20%D0%BD%D0%B0%20%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C/solution.java) |
 
 ---
 
