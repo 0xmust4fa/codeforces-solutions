@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 21 | 7 |
+| 22 | 7 |
 
 ---
 
@@ -15,7 +15,7 @@
 - [*special](#special) (1)
 - [brute force](#brute-force) (4)
 - [greedy](#greedy) (3)
-- [implementation](#implementation) (16)
+- [implementation](#implementation) (17)
 - [math](#math) (4)
 - [sortings](#sortings) (1)
 - [strings](#strings) (8)
@@ -53,6 +53,7 @@
 | 59A | [Слово](https://codeforces.com/contest/59/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/59/A%20-%20%D0%A1%D0%BB%D0%BE%D0%B2%D0%BE/solution.java) |
 | 110A | [Почти счастливое число](https://codeforces.com/contest/110/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/110/A%20-%20%D0%9F%D0%BE%D1%87%D1%82%D0%B8%20%D1%81%D1%87%D0%B0%D1%81%D1%82%D0%BB%D0%B8%D0%B2%D0%BE%D0%B5%20%D1%87%D0%B8%D1%81%D0%BB%D0%BE/solution.java) |
 | 112A | [Петя и строки](https://codeforces.com/contest/112/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/112/A%20-%20%D0%9F%D0%B5%D1%82%D1%8F%20%D0%B8%20%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8/solution.java) |
+| 116A | [Трамвай](https://codeforces.com/contest/116/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/116/A%20-%20%D0%A2%D1%80%D0%B0%D0%BC%D0%B2%D0%B0%D0%B9/solution.java) |
 | 158A | [Следующий раунд](https://codeforces.com/contest/158/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/158/A%20-%20%D0%A1%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9%20%D1%80%D0%B0%D1%83%D0%BD%D0%B4/solution.java) |
 | 236A | [Девушка или Юноша](https://codeforces.com/contest/236/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/236/A%20-%20%D0%94%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0%20%D0%B8%D0%BB%D0%B8%20%D0%AE%D0%BD%D0%BE%D1%88%D0%B0/solution.java) |
 | 263A | [Красивая матрица](https://codeforces.com/contest/263/problem/A) | 800 | [Java 21](https://github.com/0xmust4fa/codeforces-solutions/blob/HEAD/263/A%20-%20%D0%9A%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D0%B0/solution.java) |
